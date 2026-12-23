@@ -270,13 +270,13 @@ decays toward zero. Figure~\ref{ch37:growth-decay} shows both.
 ]
 \addplot[curveblue, line width=1.3pt] {exp(0.6*x)};
 \addlegendentry{growth, $k=0.6$}
-\addplot[tangentred, line width=1.3pt] {5*exp(-0.6*x)};
+\addplot[tangentred, line width=1.3pt] {exp(-0.6*x)};
 \addlegendentry{decay, $k=-0.6$}
 \addplot[gray, dashed, line width=0.8pt] {1};
 \end{axis}
 \end{tikzpicture}
-\caption{Exponential growth ($k>0$) and decay ($k<0$). Both start at the dashed
-reference and obey $y'=ky$. Growth curves upward without bound; decay falls toward
+\caption{Exponential growth ($k>0$) and decay ($k<0$), both solving $y'=ky$ with the
+same starting amount $y_0=1$ (dashed line). Growth curves upward without bound; decay falls toward
 the $t$-axis but never reaches it.}
 \label{ch37:growth-decay}
 \end{figure}
