@@ -161,7 +161,7 @@ As $n\to\infty$, $\tfrac{1}{n+1}\to 0$, so the series sums to exactly $1$. Clean
 \end{example}
 
 \begin{trapbox}
-Telescoping is seductive, and the trap is assuming \emph{everything} cancels except the first term. It does not. Always write out $S_n$ in full and see which terms survive at \emph{both} ends. Some telescopes leave two survivors on each side (when the difference skips a step, like $b_k - b_{k+2}$), giving $S_n = b_1 + b_2 - b_{n+1} - b_{n+2}$. And the sum exists only if the trailing survivors have a limit. If $b_k$ does not converge, the telescope diverges no matter how prettily the middle cancels.
+Telescoping is seductive, and the trap is assuming \emph{everything} cancels except the first term. It does not. Always write out $S_n$ in full and see which terms survive at \emph{both} ends. Some telescopes leave two survivors on each side (when the difference skips a step, like $b_k - b_{k+2}$), giving $S_n = b_1 + b_2 - b_{n+1} - b_{n+2}$. And the sum exists only if the trailing survivors have a limit. For the plain telescope $b_k - b_{k+1}$ this means that $b_k$ itself must converge; if it does not, the series diverges no matter how prettily the middle cancels. For $b_k - b_{k+2}$ it is the sum $b_{n+1}+b_{n+2}$ that must converge, and that can happen without $b_k$ converging: with $b_k=(-1)^k$ every term is $0$.
 \end{trapbox}
 
 \section{The First Thing to Check: The $n$th-Term Test}

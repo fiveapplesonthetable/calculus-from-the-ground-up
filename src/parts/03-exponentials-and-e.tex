@@ -552,7 +552,7 @@ The logarithm is exactly the tool that brings the unknown \emph{down} from the e
 \begin{example}[Continuous vs. annual compounding]\label{ch03:ex-money}
 You invest \$1000 at $6\%$ per year for $10$ years. Compare yearly compounding with continuous compounding.
 
-\textbf{Solution.} Yearly: $A = 1000(1+0.06)^{10} = 1000(1.06)^{10}\approx 1000(1.7908)=\$1790.85$. Continuous: $A = 1000\,e^{0.06\cdot 10} = 1000\,e^{0.6}\approx 1000(1.8221)=\$1822.12$. Compounding ``every instant'' instead of once a year earns an extra \$31 over the decade -- real money, but a far cry from doubling. The gap is the diminishing return we saw in Figure~\ref{ch03:fig-compound}: most of the benefit of compounding is captured already by compounding a few times a year.
+\textbf{Solution.} Yearly: $A = 1000(1+0.06)^{10} = 1000(1.06)^{10}\approx 1000(1.79085)=\$1790.85$. Continuous: $A = 1000\,e^{0.06\cdot 10} = 1000\,e^{0.6}\approx 1000(1.82212)=\$1822.12$. Compounding ``every instant'' instead of once a year earns an extra \$31 over the decade -- real money, but a far cry from doubling. The gap is the diminishing return we saw in Figure~\ref{ch03:fig-compound}: most of the benefit of compounding is captured already by compounding a few times a year.
 \end{example}
 
 \begin{example}[How many terms of the series?]\label{ch03:ex-series}
@@ -560,7 +560,7 @@ Estimate $e$ using the series through the $1/4!$ term, and bound the error.
 
 \textbf{Solution.} The partial sum is
 \[
-1 + 1 + \tfrac12 + \tfrac16 + \tfrac{1}{24} = 2 + 0.5 + 0.16667 + 0.04167 = 2.70833.
+1 + 1 + \tfrac12 + \tfrac16 + \tfrac{1}{24} \approx 2 + 0.5 + 0.166667 + 0.041667 \approx 2.70833.
 \]
 The true value is $2.71828$, so the error is about $0.00995$. The first omitted term is $1/5! = 1/120 \approx 0.00833$, and indeed the total error is just a touch more than that one term -- because every \emph{later} term is far smaller still. This is the hallmark of a fast series: the error is essentially the size of the first thing you dropped.
 \end{example}
@@ -568,7 +568,7 @@ The true value is $2.71828$, so the error is about $0.00995$. The first omitted 
 \begin{example}[Estimating the starting slope of $3^x$]\label{ch03:ex-slope}
 Estimate $M(3)=\lim_{h\to0}(3^h-1)/h$ numerically, and say what it means.
 
-\textbf{Solution.} With $h=0.001$: $3^{0.001}=e^{0.001\ln 3}\approx 1+0.001(1.0986)=1.0010986$, so $(3^{0.001}-1)/0.001 \approx 1.0986$. Thus $M(3)\approx 1.099$, matching our table. It means the curve $3^x$ crosses $(0,1)$ at slope $1.099$ -- a bit steeper than $45^\circ$ -- which is why $3$ overshoots the magic base $e$. (And note $1.0986\approx \ln 3$: the starting slope of $a^x$ is precisely $\ln a$, a fact we will prove once we have the chain rule, since $a^x = e^{x\ln a}$.)
+\textbf{Solution.} With $h=0.001$ a calculator gives $3^{0.001}\approx 1.0010992$, so $(3^{0.001}-1)/0.001 \approx 1.0992$. A smaller step, $h=0.0001$, gives $1.0987$. Thus $M(3)\approx 1.099$, matching our table. It means the curve $3^x$ crosses $(0,1)$ at slope $1.099$ -- a bit steeper than $45^\circ$ -- which is why $3$ overshoots the magic base $e$. (And note that these values close in on $\ln 3\approx 1.0986$: the starting slope of $a^x$ is precisely $\ln a$, a fact we will prove once we have the chain rule, since $a^x = e^{x\ln a}$.)
 \end{example}
 
 \section{Exercises}
@@ -614,5 +614,5 @@ Prove that the starting slope $M(a)=\lim_{h\to0}(a^h-1)/h$ satisfies $M(a^2)=2M(
 \end{exercise}
 
 \begin{exercise}[Challenge]
-The number $e$ is irrational. Here is the first step of Euler's argument. Suppose for contradiction $e=p/q$ for integers $p,q$. Multiply the series $e=\sum 1/n!$ by $q!$. Argue that $q!\,e$ would have to be an integer, but that the tail $\sum_{n=q+1}^{\infty} q!/n!$ is a positive number strictly less than $1$ (compare it with a geometric series). Conclude that no such $p,q$ exist. Fill in the comparison that bounds the tail below $1$.
+The number $e$ is irrational. Here is the first step of Fourier's argument (Euler had proved it earlier, by continued fractions). Suppose for contradiction $e=p/q$ for integers $p,q$. Multiply the series $e=\sum 1/n!$ by $q!$. Argue that $q!\,e$ would have to be an integer, but that the tail $\sum_{n=q+1}^{\infty} q!/n!$ is a positive number strictly less than $1$ (compare it with a geometric series). Conclude that no such $p,q$ exist. Fill in the comparison that bounds the tail below $1$.
 \end{exercise}
